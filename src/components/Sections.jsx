@@ -3,6 +3,7 @@ import { AnimatePresence, motion } from 'framer-motion'
 import { FaArrowUpRightFromSquare, FaEnvelope, FaGithub, FaLinkedin, FaLocationDot, FaPhone, FaTrophy } from 'react-icons/fa6'
 import { achievements, experience, profile, projects, services, skills } from '../data'
 import { Section, card, reveal } from './ui'
+import { SiLeetcode } from 'react-icons/si'
 
 export function Skills() {
   const [tab, setTab] = useState('Backend')
@@ -134,6 +135,7 @@ export function Footer() {
       <div className="mb-4 flex justify-center gap-5 text-2xl text-zinc-300">
         <a href={profile.github} target="_blank" rel="noreferrer" aria-label="GitHub" className="hover:text-gold"><FaGithub /></a>
         <a href={profile.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn" className="hover:text-gold"><FaLinkedin /></a>
+        <a href={profile.leetcode} target="_blank" rel="noreferrer" aria-label="LeetCode" className="hover:text-gold"><SiLeetcode /></a>
         <a href={`mailto:${profile.email}`} aria-label="Email" className="hover:text-gold"><FaEnvelope /></a>
       </div>
       © {new Date().getFullYear()} {profile.name}. All rights reserved.

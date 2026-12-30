@@ -12,7 +12,8 @@ export const profile = {
   phone: '+91-7666502153',
   location: 'Pune, Maharashtra',
   github: 'https://github.com/shubhamhurde',
-  linkedin: 'https://www.linkedin.com/in/shubham-hurde-824960299/',
+  linkedin: 'https://www.linkedin.com/in/shubham-hurde/',
+  leetcode: 'https://leetcode.com/u/CH9zBmBWae/',
 }
 
 export const skills = {
